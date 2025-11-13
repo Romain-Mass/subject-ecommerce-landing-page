@@ -1,0 +1,108 @@
+body {
+    min-height: 100vh;
+    font-family: "Kumbh Sans";
+}
+.card {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    margin: 60px;
+    margin-left: 300px;
+}
+.images2 {
+    margin-top: 20px;
+    margin-left: 10px;
+}
+.boite2 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+}
+.demi {
+    background-color: #1D2026;
+    color: white;
+    font-weight: 600;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 14px;
+}
+.p1 {
+    color: #1D2026;
+    font-weight: 700;
+}
+h1 {
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 48px;
+
+}
+h4 {
+    color: #69707D;
+}
+.para {
+    color: #69707D;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+}
+.bas  {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.price1 {
+    text-decoration: line-through;
+    color: #69707D;
+    font-weight: 700;
+}
+.more {
+    color: #FF7E1B;
+    font-size: 30px;
+    font-weight: bold;
+}
+.boite3 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 50px;
+    background-color: #F6F8FD;
+    border-radius: 10px;
+    padding: 10px;
+}
+.boite4 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+    background-color: #FF7E1B;
+    border-radius: 12px;
+    width: max-content;
+}
+.min {
+    border: none;
+    background: none;
+}
+.plus {
+    border: none;
+    background: none;
+}
+.image:hover {
+    background-color: #FFFFFF80;
+    opacity: 50%;
+}
+.more:hover {
+    color: #FFAB6A;
+}
+.boite4:hover {
+    background-color: #FFAB6A;
+}
+.images4:hover {
+    color: #FFAB6A;
+}
+.shape {
+    margin-left: 30px;
+}
+.cart {
+    margin-right: 30px;
+}
